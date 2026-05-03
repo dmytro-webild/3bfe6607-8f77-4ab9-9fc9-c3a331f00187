@@ -95,7 +95,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/smiling-successful-businesspeople-showing-thumb-up-sign-office_23-2147923403.jpg",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/young-female-dentist-treating-patients-teeth-with-dental-microscope-dentistry-concept_169016-67130.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/young-female-dentist-treating-patients-teeth-with-dental-microscope-dentistry-concept_169016-67130.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -174,7 +174,7 @@ export default function LandingPage() {
           title: "Satisfaction Rate",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/dentist-smiling-while-examining-patient_107420-65292.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/dentist-smiling-while-examining-patient_107420-65292.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -190,21 +190,21 @@ export default function LandingPage() {
           title: "Regular Checkups",
           subtitle: "Prevention is key",
           description: "Routine exams to keep your teeth strong.",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-medical-scalpel-with-other-instruments-medicine_23-2149299235.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-medical-scalpel-with-other-instruments-medicine_23-2149299235.jpg?_wi=1",
         },
         {
           tag: "Aesthetic",
           title: "Teeth Whitening",
           subtitle: "Brighten your smile",
           description: "Safe, professional whitening services.",
-          imageSrc: "http://img.b2bpic.net/free-photo/dental-tools-equipment-white-background_1232-4422.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dental-tools-equipment-white-background_1232-4422.jpg?_wi=1",
         },
         {
           tag: "Specialized",
           title: "Orthodontics",
           subtitle: "Straighten your teeth",
           description: "Custom aligners for a confident smile.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-dental-office-dentist-work-dental-treatment-concept_169016-66732.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-dental-office-dentist-work-dental-treatment-concept_169016-66732.jpg?_wi=1",
         },
       ]}
       title="Our Clinical Services"
@@ -255,7 +255,7 @@ export default function LandingPage() {
           quote: "I am so impressed with the care I received here.",
           tag: "Happy",
           avatarSrc: "http://img.b2bpic.net/free-photo/side-view-smiley-doctor-checking-patient_23-2149726926.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-treating-patients-teeth-with-dental-microscope-dentistry-concept_169016-67130.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-treating-patients-teeth-with-dental-microscope-dentistry-concept_169016-67130.jpg?_wi=2",
           imageAlt: "patient smiling in dental chair",
         },
         {
@@ -266,7 +266,7 @@ export default function LandingPage() {
           quote: "Highly recommend this clinic to my friends.",
           tag: "Professional",
           avatarSrc: "http://img.b2bpic.net/free-photo/doctor-writing-reports-while-discussing-with-patient_107420-74006.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/dentist-smiling-while-examining-patient_107420-65292.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dentist-smiling-while-examining-patient_107420-65292.jpg?_wi=2",
           imageAlt: "patient smiling in dental chair",
         },
         {
@@ -277,7 +277,7 @@ export default function LandingPage() {
           quote: "The staff are so friendly and efficient.",
           tag: "Friendly",
           avatarSrc: "http://img.b2bpic.net/free-photo/attractive-patient-redviolet-dress-laying-dental-chair-while-female-dentist-treating-her-teeth-with-special-instruments_627829-9765.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-medical-scalpel-with-other-instruments-medicine_23-2149299235.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-medical-scalpel-with-other-instruments-medicine_23-2149299235.jpg?_wi=2",
           imageAlt: "patient smiling in dental chair",
         },
         {
@@ -288,7 +288,7 @@ export default function LandingPage() {
           quote: "Best dental visit I've ever had.",
           tag: "Amazing",
           avatarSrc: "http://img.b2bpic.net/free-photo/female-patient-smiling-while-talking-doctor_107420-65663.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/dental-tools-equipment-white-background_1232-4422.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dental-tools-equipment-white-background_1232-4422.jpg?_wi=2",
           imageAlt: "patient smiling in dental chair",
         },
         {
@@ -299,7 +299,7 @@ export default function LandingPage() {
           quote: "Very comfortable and professional team.",
           tag: "Reliable",
           avatarSrc: "http://img.b2bpic.net/free-photo/adoptive-mother-spending-time-with-her-daughter_23-2149501239.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-dental-office-dentist-work-dental-treatment-concept_169016-66732.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-dental-office-dentist-work-dental-treatment-concept_169016-66732.jpg?_wi=2",
           imageAlt: "patient smiling in dental chair",
         },
       ]}
